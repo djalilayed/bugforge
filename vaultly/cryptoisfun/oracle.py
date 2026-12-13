@@ -1,4 +1,6 @@
 # script by deepseek for bugforge room vaulty.
+# youtube video walk through: https://youtu.be/tkxKUMlRBHg
+
 
 import base64, urllib.request, urllib.error, os, json, sys, time
 from urllib.parse import urlparse, parse_qs
